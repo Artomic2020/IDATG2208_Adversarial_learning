@@ -1,14 +1,18 @@
+
+
+
 ### Seed 42 run grid
 
 | Dataset | Method | Baseline | V1 Robustness | V2 Step size | V3 recomputation threshold | V4 random restarts| V5 second small
-CNN |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | CIFAR-100 | Full PGD | ✓ | □ | □ | □ | □ | □ |
 | CIFAR-100 | Early-stopped PGD | ✓ | □ | □ | □ | □ | □ |
 | CIFAR-100 | Spiking-PGD | ✓ | □ | □ | □ | □ | □ |
 | SVHN | Full PGD | ✓ | □ | □ | □ | □ | □ |
 | SVHN | Early-stopped PGD | ✓ | □ | □ | □ | □ | □ |
 | SVHN | Spiking-PGD | ✓ | □ | □ | □ | □ | □ |
+
+
 
 **6 completed baselines · 30 planned variant checks.** Each box represents one alternate setting.
 
