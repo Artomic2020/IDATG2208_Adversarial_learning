@@ -18,6 +18,17 @@ parser.add_argument('--eval-step-size', type=int, help='PGD evaluation step size
 
 **6 completed baselines · 30 planned variant checks.** Each box represents one alternate setting.
 
+| Dataset | Training method | Training time | Clean accuracy | PGD-20 in run summary | Extra eval 1 | Extra eval 2 |
+|---|---|---:|---:|---:|---:|---:|
+| CIFAR-100 | Full PGD | 32.95 min | 32.70% | 16.90% | 24.19% | 11.28% |
+| CIFAR-100 | Early-stopped PGD | 32.94 min | **48.03%** | **16.97%** | **30.88%** | 8.45% |
+| CIFAR-100 | Spiking PGD | 32.95 min | 31.25% | 15.28% | 22.81% | 9.76% |
+| SVHN | Full PGD | 49.14 min | 86.57% | 43.48% | 67.57% | 23.41% |
+| SVHN | Early-stopped PGD | 49.14 min | **93.48%** | 39.86% | **72.91%** | 17.62% |
+| SVHN | Spiking PGD | 49.15 min | 84.86% | **47.25%** | 67.75% | **28.27%** |
+
+
+
 For Checkpoint 2, I compared three methods for generating adversarial examples during training: full PGD, early-stopped PGD, and Spiking-PGD. 
 I trained ResNet‑18 on CIFAR‑100 and SVHN and compared clean and robust test accuracy. For each dataset, all three methods had the same training-time budget on a single GPU.
 
