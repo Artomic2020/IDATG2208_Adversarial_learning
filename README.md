@@ -16,6 +16,18 @@ parser.add_argument('--eval-checkpoint', type=Path, help='Evaluate saved weights
 parser.add_argument('--eval-eps', type=int, default=8,help='Evaluation perturbation budget in units of 1/255.',)
 parser.add_argument('--eval-step-size', type=int, help='PGD evaluation step size in units of 1/255.',)
 
+V2 — PGD-20 Evaluation Step-Size Sweep
+| Dataset | Method | Clean accuracy | V2 α = 1/255 | V2 α = 2/255 | V2 α = 4/255 |
+|---|---|---:|---:|---:|---:|
+| CIFAR-100 | Spiking | 31.25% | 15.38% | 15.28% | 15.20% |
+| CIFAR-100 | Early | 47.68% | 16.66% | 16.38% | 16.14% |
+| CIFAR-100 | Full | 36.50% | 19.07% | 18.85% | 18.92% |
+| SVHN | Spiking | 84.86% | 48.46% | 47.25% | 46.95% |
+| SVHN | Early | 93.48% | 42.56% | 39.86% | 39.01% |
+| SVHN | Full | 86.57% | 45.18% | 43.48% | 42.97% |
+
+
+
 **6 completed baselines · 30 planned variant checks.** Each box represents one alternate setting.
 
 | Dataset | Training method | Training time | Clean accuracy | PGD-20 in run summary | Extra eval 1 | Extra eval 2 |
