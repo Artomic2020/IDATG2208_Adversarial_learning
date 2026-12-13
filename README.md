@@ -5,12 +5,12 @@
 
 | Dataset | Method | Baseline | V1 Robustness | V2 Step size | V3 recomputation threshold | V4 random restarts| V5 second small
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| CIFAR-100 | Full PGD | ✓ | ✓ | ✓ | □ | □ | □ |
-| CIFAR-100 | Early-stopped PGD | ✓ |✓ |  ✓ | □ | □ | □ |
-| CIFAR-100 | Spiking-PGD | ✓ | ✓ |  ✓ | □ | □ | □ |
-| SVHN | Full PGD | ✓ | ✓ |  ✓ | □ | □ | □ |
-| SVHN | Early-stopped PGD | ✓ | ✓ |  ✓ | □ | □ | □ |
-| SVHN | Spiking-PGD | ✓ | ✓ |  ✓ | □ | □ | □ |
+| CIFAR-100 | Full PGD | ✓ | ✓ | ✓ | ✓ | ✓ | □ |
+| CIFAR-100 | Early-stopped PGD | ✓ |✓ |  ✓ | ✓ | ✓ | □ |
+| CIFAR-100 | Spiking-PGD | ✓ | ✓ |  ✓ | ✓ | ✓ | □ |
+| SVHN | Full PGD | ✓ | ✓ |  ✓ | ✓ | ✓ | □ |
+| SVHN | Early-stopped PGD | ✓ | ✓ |  ✓ | ✓ | ✓ | □ |
+| SVHN | Spiking-PGD | ✓ | ✓ |  ✓ | ✓ | ✓ | □ |
 
 parser.add_argument('--eval-checkpoint', type=Path, help='Evaluate saved weights without training.')
 parser.add_argument('--eval-eps', type=int, default=8,help='Evaluation perturbation budget in units of 1/255.',)
