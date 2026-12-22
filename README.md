@@ -20,7 +20,7 @@ training parameters.
 
 
 ## Checkpoint 1 · Dataset 1 (CIFAR-100) · Standard ResNet-18
-=======
+
 **Clean baseline: 40.53% test accuracy** after 10 epochs on an NVIDIA GeForce RTX 4060 Laptop GPU (seed `42`).
 
 
