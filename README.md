@@ -1,6 +1,16 @@
-<<<<<<< HEAD
-=======
-<<<<<<< Updated upstream
+Adversarial training in deep learning introduces perturbed examples into the train
+ing loop to improve the robustness of image classification models. While effec
+tive, iterative gradient-based adversarial training incurs substantial computational
+costs. Spiking-PGD seeks to reduce these costs through selective gradient recom
+putation. This study reproduces and extends the experimental work of Hou et
+al., comparing Full PGD, Early-stopped PGD, and Spiking-PGD under controlled
+computational budgets. A systematic parameter sensitivity analysis is conducted
+on CIFAR-100 and SVHN using ResNet-18 and Spiking-PGD. The report fur
+ther extends the research to an independently specified five-layer narrow CNN
+to compare network architectures based on computational efficiency, classifica
+tion accuracy, and adversarial method robustness. The results highlight some of
+the relevant dataset characteristics, model architecture differences, and adversarial
+training parameters.
 **Best clean baseline: 40.53% test accuracy** after 10 epochs on an NVIDIA GeForce RTX 4060 Laptop GPU (seed `42`).
 
 ## Checkpoint 1 · Dataset 1 (CIFAR-100) · Standard ResNet-18
