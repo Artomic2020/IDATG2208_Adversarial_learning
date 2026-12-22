@@ -1,6 +1,6 @@
 
 ## Adversarial Training under Computational Constraints:
-##Spiking PGD, Robustness and Parameter Sensitivity
+## Spiking PGD, Robustness and Parameter Sensitivity
 
 Adversarial training in deep learning introduces perturbed examples into the train
 ing loop to improve the robustness of image classification models. While effec
