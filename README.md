@@ -7,8 +7,8 @@ ing loop to improve the robustness of image classification models. While effec
 tive, iterative gradient-based adversarial training incurs substantial computational
 costs. Spiking-PGD seeks to reduce these costs through selective gradient recomputation. 
 This study reproduces and extends the experimental work of of selected results from Fine-Grained 
-Iterative Adversarial Attacks with Limited Computation Budget by (Hou et al., 2025) comparing 
-Full PGD,  Early-stopped PGD, and Spiking-PGD under controlled computational budgets. 
+Iterative Adversarial Attacks with Limited Computation Budget (Hou et al., 2025) comparing 
+Full PGD, Early-stopped PGD, and Spiking-PGD under controlled computational budgets. 
 A systematic parameter sensitivity analysi is conductedon CIFAR-100 and SVHN using ResNet-18 
 and Spiking-PGD. The report furthers the research to an independently specified five-layer narrow 
 convolusional neural network (CNN) to compare network architectures based on computational efficiency, 
@@ -16,7 +16,11 @@ classification accuracy, and adversarial method robustness. The results highligh
 the relevant dataset characteristics, model architecture differences, and adversarial
 training parameters.
 
+## Introduction
 
+Hou, Z., Gao, W., & Liu, X. (2026). Fine-grained iterative adversarial attacks with limited
+computation budget. In Proceedings of the Fourteenth International Conference on Learning
+Representations (ICLR 2026). https://arxiv.org/abs/2510.26981
 
 
 ## Checkpoint 1 · Dataset 1 (CIFAR-100) · Standard ResNet-18
