@@ -57,7 +57,7 @@ Test images counted: 10000
 
 ### Seed 42 run grid (variants high/low)  Checkpoint 3 06.12.26
 
-| Dataset | Method | Baseline | V1 Robustness | V2 Step size | V3 recomputation threshold | V4 random restarts| V5 second small
+| Dataset | Method | Baseline | V1 Robustness | V2 Step size | V3 Recomputation threshold | V4 random restarts| V5 small CNN
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CIFAR-100 | Full PGD | ✓ | ✓ | ✓ | ✓ | ✓ | ✓  |
 | CIFAR-100 | Early-stopped PGD | ✓ |✓ |  ✓ | ✓ | ✓ | ✓ |
