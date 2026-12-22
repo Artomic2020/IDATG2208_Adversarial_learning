@@ -54,10 +54,6 @@ Test images counted: 10000
 Training on: cuda
 Epoch [10/10]  Train Loss:  2.0658 | Train Acc: 43.84% | Test Acc:  40.53%
 Test images counted: 10000
->>>>>>> Stashed changes
->>>>>>> 1815580 (Complete adversarial training experiments, parameter sensitivity and computational efficiency analysis)
-
-
 
 ### Seed 42 run grid (variants high/low)  Checkpoint 3 06.12.26
 
