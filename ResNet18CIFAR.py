@@ -61,7 +61,7 @@ class BasicBlock(nn.Module):
         out = self.relu(out)
         out = self.conv2(out)
         out = self.bn2(out)
-        out + self.shortcut(x)
+        out = out + self.shortcut(x)
         out = self.relu(out)
         return(out)
     
@@ -121,7 +121,7 @@ scheduler = optim.lr_scheduler.StepLR(optimizer, step_size=30, gamma=0.1) #StepL
 
 #Train the model
 
-num_epochs = 10
+num_epochs = 10  # according to the paper the numberof iterations to T0=20 for visiontasks and T0=200 for graph tasks.
 train_losses, train_acc_list, test_acc_list = [], [], []
 
 for epoch in range (num_epochs):

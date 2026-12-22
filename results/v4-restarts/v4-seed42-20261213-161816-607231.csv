@@ -1,0 +1,7 @@
+dataset,method,checkpoint,clean_accuracy_pct,pgd20_1_starts_pct,pgd20_5_starts_pct,pgd20_10_starts_pct
+cifar100,full,results\seed42-baselines\cifar100\full\cifar100_full_pgd10_seed42_budget32.94m_weights.pth,32.70,16.96,16.77,16.71
+cifar100,early,results\seed42-baselines\cifar100\early\cifar100_early_pgd3_seed42_budget32.94m_weights.pth,48.03,16.93,16.72,16.69
+cifar100,spiking,results\seed42-baselines\cifar100\spiking\cifar100_spiking_pgd10_seed42_rho0.02_budget32.94m_weights.pth,31.25,15.28,15.15,15.14
+svhn,full,results\seed42-baselines\svhn\full\svhn_full_pgd10_seed42_budget49.14m_weights.pth,86.57,43.58,42.86,42.66
+svhn,early,results\seed42-baselines\svhn\early\svhn_early_pgd3_seed42_budget49.14m_weights.pth,93.48,39.84,38.86,38.59
+svhn,spiking,results\seed42-baselines\svhn\spiking\svhn_spiking_pgd10_seed42_rho0.02_budget49.14m_weights.pth,84.86,47.28,46.74,46.57

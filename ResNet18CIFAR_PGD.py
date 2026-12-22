@@ -64,7 +64,7 @@ class BasicBlock(nn.Module):
         out = self.relu(out)
         out = self.conv2(out)
         out = self.bn2(out)
-        out + self.shortcut(x)
+        out = out + self.shortcut(x) # corrected
         out = self.relu(out)
         return(out)
     #between loading a batch and computing the training loss

@@ -1,0 +1,5 @@
+Running on cuda
+PGD-20 settings | eps=12/255 | alpha=2/255
+Attack success rate: 0.00% (0/5099)
+Wrong-class confidence unavailable (no successful examples)
+Clean test accuracy: 19.59% | PGD-20 accuracy: 19.59%

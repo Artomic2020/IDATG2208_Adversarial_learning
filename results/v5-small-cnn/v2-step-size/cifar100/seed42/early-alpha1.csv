@@ -1,0 +1,2 @@
+dataset,method,seed,eval_eps_255,alpha_255,clean_accuracy_pct,pgd20_accuracy_pct,checkpoint
+cifar100,early,42,8,1,39.35,14.78,results\v5-small-cnn\cifar100\seed42\small_cnn_cifar100_early_pgd3_seed42_budget32.94m_weights.pth

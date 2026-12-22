@@ -1,0 +1,2 @@
+dataset,method,seed,eval_eps_255,alpha_255,clean_accuracy_pct,pgd20_accuracy_pct,checkpoint
+svhn,early,42,8,2,86.01,24.37,results\v5-small-cnn\svhn\seed42\small_cnn_svhn_early_pgd3_seed42_budget49.14m_weights.pth

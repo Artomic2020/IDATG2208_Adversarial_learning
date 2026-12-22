@@ -1,0 +1,2 @@
+epoch,batches_trained,batches_per_epoch,adversarial_train_loss,adversarial_train_accuracy_pct,clean_test_accuracy_pct,pgd20_robust_test_accuracy_pct,training_minutes,spiking_layer_recompute_fraction
+1,573,573,2.287989643855937,17.12464337878974,19.587430854333128,19.587430854333128,4.806585345000106,

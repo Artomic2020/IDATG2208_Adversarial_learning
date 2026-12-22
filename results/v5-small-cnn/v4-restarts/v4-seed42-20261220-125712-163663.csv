@@ -1,0 +1,7 @@
+dataset,method,checkpoint,clean_accuracy_pct,pgd20_1_starts_pct,pgd20_5_starts_pct,pgd20_10_starts_pct
+cifar100,full,results\v5-small-cnn\cifar100\seed42\small_cnn_cifar100_full_pgd10_seed42_budget32.94m_weights.pth,32.77,16.69,16.52,16.51
+cifar100,early,results\v5-small-cnn\cifar100\seed42\small_cnn_cifar100_early_pgd3_seed42_budget32.94m_weights.pth,39.35,14.53,14.33,14.25
+cifar100,spiking,results\v5-small-cnn\cifar100\seed42\small_cnn_cifar100_spiking_pgd10_seed42_rho0.02_budget32.94m_weights.pth,33.22,15.97,15.77,15.68
+svhn,full,results\v5-small-cnn\svhn\seed42\small_cnn_svhn_full_pgd10_seed42_budget49.14m_weights.pth,19.59,19.59,19.59,19.59
+svhn,early,results\v5-small-cnn\svhn\seed42\small_cnn_svhn_early_pgd3_seed42_budget49.14m_weights.pth,86.01,24.46,23.29,22.99
+svhn,spiking,results\v5-small-cnn\svhn\seed42\small_cnn_svhn_spiking_pgd10_seed42_rho0.02_budget49.14m_weights.pth,19.59,19.59,19.59,19.59

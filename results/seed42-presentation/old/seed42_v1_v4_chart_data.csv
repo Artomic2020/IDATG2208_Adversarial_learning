@@ -1,0 +1,94 @@
+variant,dataset,model,method,x,pgd20_accuracy_pct
+v1,cifar100,ResNet-18,early,4,30.88
+v1,cifar100,ResNet-18,early,8,16.38
+v1,cifar100,ResNet-18,early,12,8.45
+v1,cifar100,ResNet-18,full,4,24.19
+v1,cifar100,ResNet-18,full,8,18.85
+v1,cifar100,ResNet-18,full,12,11.28
+v1,cifar100,ResNet-18,spiking,8,15.28
+v1,cifar100,ResNet-18,spiking,12,9.76
+v1,cifar100,Small CNN,early,8,14.5
+v1,cifar100,Small CNN,full,8,16.66
+v1,cifar100,Small CNN,spiking,8,15.86
+v1,svhn,ResNet-18,early,4,72.91
+v1,svhn,ResNet-18,early,8,39.86
+v1,svhn,ResNet-18,early,12,17.62
+v1,svhn,ResNet-18,full,4,67.57
+v1,svhn,ResNet-18,full,8,43.48
+v1,svhn,ResNet-18,full,12,23.41
+v1,svhn,ResNet-18,spiking,4,67.75
+v1,svhn,ResNet-18,spiking,8,47.25
+v1,svhn,ResNet-18,spiking,12,28.27
+v1,svhn,Small CNN,early,8,24.36616472034419
+v1,svhn,Small CNN,full,8,19.587430854333128
+v1,svhn,Small CNN,spiking,8,19.587430854333128
+v2,cifar100,ResNet-18,early,1,16.66
+v2,cifar100,ResNet-18,early,2,16.38
+v2,cifar100,ResNet-18,early,4,16.14
+v2,cifar100,ResNet-18,full,1,19.07
+v2,cifar100,ResNet-18,full,2,18.85
+v2,cifar100,ResNet-18,full,4,18.92
+v2,cifar100,ResNet-18,spiking,1,15.38
+v2,cifar100,ResNet-18,spiking,2,15.28
+v2,cifar100,ResNet-18,spiking,4,15.2
+v2,cifar100,Small CNN,early,2,14.5
+v2,cifar100,Small CNN,full,2,16.66
+v2,cifar100,Small CNN,spiking,2,15.86
+v2,svhn,ResNet-18,early,1,42.56
+v2,svhn,ResNet-18,early,2,39.86
+v2,svhn,ResNet-18,early,4,39.01
+v2,svhn,ResNet-18,full,1,45.18
+v2,svhn,ResNet-18,full,2,43.48
+v2,svhn,ResNet-18,full,4,42.97
+v2,svhn,ResNet-18,spiking,1,48.46
+v2,svhn,ResNet-18,spiking,2,47.25
+v2,svhn,ResNet-18,spiking,4,46.95
+v2,svhn,Small CNN,early,2,24.36616472034419
+v2,svhn,Small CNN,full,2,19.587430854333128
+v2,svhn,Small CNN,spiking,2,19.587430854333128
+v3,cifar100,ResNet-18,spiking,0.01,16.24
+v3,cifar100,ResNet-18,spiking,0.04,15.94
+v3,cifar100,Small CNN,spiking,0.01,16.6
+v3,cifar100,Small CNN,spiking,0.02,15.86
+v3,cifar100,Small CNN,spiking,0.04,15.05
+v3,svhn,ResNet-18,spiking,0.01,43.99585125998771
+v3,svhn,ResNet-18,spiking,0.04,0.1344499078057775
+v3,svhn,Small CNN,spiking,0.01,19.587430854333128
+v3,svhn,Small CNN,spiking,0.02,19.587430854333128
+v3,svhn,Small CNN,spiking,0.04,0.0
+v4,cifar100,ResNet-18,early,1,16.93
+v4,cifar100,ResNet-18,early,5,16.72
+v4,cifar100,ResNet-18,early,10,16.69
+v4,cifar100,ResNet-18,full,1,16.96
+v4,cifar100,ResNet-18,full,5,16.77
+v4,cifar100,ResNet-18,full,10,16.71
+v4,cifar100,ResNet-18,spiking,1,15.28
+v4,cifar100,ResNet-18,spiking,5,15.15
+v4,cifar100,ResNet-18,spiking,10,15.14
+v4,cifar100,Small CNN,early,1,14.53
+v4,cifar100,Small CNN,early,5,14.33
+v4,cifar100,Small CNN,early,10,14.25
+v4,cifar100,Small CNN,full,1,16.69
+v4,cifar100,Small CNN,full,5,16.52
+v4,cifar100,Small CNN,full,10,16.51
+v4,cifar100,Small CNN,spiking,1,15.97
+v4,cifar100,Small CNN,spiking,5,15.77
+v4,cifar100,Small CNN,spiking,10,15.68
+v4,svhn,ResNet-18,early,1,39.84
+v4,svhn,ResNet-18,early,5,38.86
+v4,svhn,ResNet-18,early,10,38.59
+v4,svhn,ResNet-18,full,1,43.58
+v4,svhn,ResNet-18,full,5,42.86
+v4,svhn,ResNet-18,full,10,42.66
+v4,svhn,ResNet-18,spiking,1,47.28
+v4,svhn,ResNet-18,spiking,5,46.74
+v4,svhn,ResNet-18,spiking,10,46.57
+v4,svhn,Small CNN,early,1,24.46
+v4,svhn,Small CNN,early,5,23.29
+v4,svhn,Small CNN,early,10,22.99
+v4,svhn,Small CNN,full,1,19.59
+v4,svhn,Small CNN,full,5,19.59
+v4,svhn,Small CNN,full,10,19.59
+v4,svhn,Small CNN,spiking,1,19.59
+v4,svhn,Small CNN,spiking,5,19.59
+v4,svhn,Small CNN,spiking,10,19.59

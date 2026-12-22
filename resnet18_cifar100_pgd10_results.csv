@@ -1,0 +1,2 @@
+"Epoch","AdversarialTrainLoss","AdversarialTrainAccuracyPct","CleanTestAccuracyPct","PGD20RobustTestAccuracyPct","WholeRunMinutes"
+"10","3.6939","14.27","23.98","","31.21"
