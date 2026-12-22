@@ -1,3 +1,7 @@
+*# Adversarial Training under Computational Constraints
+
+## Introduction
+
 Adversarial training in deep learning introduces perturbed examples into the train
 ing loop to improve the robustness of image classification models. While effec
 tive, iterative gradient-based adversarial training incurs substantial computational
