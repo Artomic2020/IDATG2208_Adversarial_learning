@@ -11,6 +11,13 @@ to compare network architectures based on computational efficiency, classifica
 tion accuracy, and adversarial method robustness. The results highlight some of
 the relevant dataset characteristics, model architecture differences, and adversarial
 training parameters.
+
+
+
+
+
+
+
 **Best clean baseline: 40.53% test accuracy** after 10 epochs on an NVIDIA GeForce RTX 4060 Laptop GPU (seed `42`).
 
 ## Checkpoint 1 · Dataset 1 (CIFAR-100) · Standard ResNet-18
