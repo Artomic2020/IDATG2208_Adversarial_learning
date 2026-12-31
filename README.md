@@ -51,7 +51,7 @@ images and 100 testing images per class. These classes are grouped into 20 super
 superclass encompasses five classes that are semantically related as follows:
 
 -  Insects: bee, beetle, butterfly, caterpillar, cockroach
--  - Large carnivores: bear, leopard, lion, tiger, wolf
+-  Large carnivores: bear, leopard, lion, tiger, wolf
 
 The CIFAR-100 dataset is one of the labeled subsets of the 80 million tiny images dataset. CIFAR-
 10 and CIFAR-100 were created by Alex Krizhevsky, Vinod Nair, and Geoffrey Hinton (Krizhevsky,
