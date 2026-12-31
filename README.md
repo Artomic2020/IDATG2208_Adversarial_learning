@@ -26,11 +26,14 @@ Representations (ICLR 2026). https://arxiv.org/abs/2510.26981
 
 The objective of this research is to investigate and develop methodological approaches for machine learning, with a particular focus on adversarial learning, robustness, and computational efficiency. The research aims to examine how different learning strategies, model architectures, training procedures, and adversarial conditions influence model performance, reliability, and resilience. Furthermore, it seeks to establish systematic evaluation frameworks for assessing the robustness and generalisation capabilities of machine learning models under different adversarial scenarios.
 
-3. Features
-4. System Architecture
-5. Technology Stack
-6. Installation
-7. Usage
+
+## Development Environment
+- Python – experimental implementation and data processing
+- PyTorch – deep learning framework, with potential future TensorFlow implementation
+- CUDA – GPU-accelerated computation
+- PowerShell – experiment orchestration and batch execution
+- Visual Studio Code – development environment
+- Git / GitHub – source code, version control and experimental results repository
 
 ## Dataset Overview
 ### CIFAR-10
