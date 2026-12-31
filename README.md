@@ -41,11 +41,9 @@ of images.
 
 ### CIFAR-10
 
-SVHN (Street View House Numbers) is a real-world digit recognition dataset containing over
-600,000 labeled images of House Number digits from Google Street View, available in both
-full-resolution and 32×32 cropped formats, labeled as 10 digit classes (0–9). The dataset contains
-real-world images of house numbers exhibiting variations in perspective, skew, illumination, back-
-ground complexity, and numeral styles (Netzer et al., 2011)
+The CIFAR-10 dataset consists of 60000 32x32 colour images in 10 classes, with 6000 images per class. There are 50000 training images and 10000 test images.
+- Animals: bird, cat, deer, dog, frog, horse
+- Vehicles: airplane, automobile, ship, truck
 
 ### CIFAR-100
 The CIFAR-100 dataset consists of 100 classes, each containing 600 images. There are 500 training
