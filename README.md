@@ -16,8 +16,6 @@ classification accuracy, and adversarial method robustness. The results highligh
 the relevant dataset characteristics, model architecture differences, and adversarial
 training parameters.
 
-## Introduction
-
 Hou, Z., Gao, W., & Liu, X. (2026). Fine-grained iterative adversarial attacks with limited
 computation budget. In Proceedings of the Fourteenth International Conference on Learning
 Representations (ICLR 2026). https://arxiv.org/abs/2510.26981
