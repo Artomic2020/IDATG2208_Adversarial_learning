@@ -1,0 +1,168 @@
+ACADEMIC EVALUATION & RESTRICTED REUSE LICENCE
+──────────────────────────────────────────────────────────────
+
+
+Copyright © 2026 Art Jorstad Olson. All Rights Reserved.
+
+──────────────────────────────────────────────────────────────
+1. OWNERSHIP AND INTELLECTUAL PROPERTY
+
+This project, including its original source code, documentation,
+architecture, methodology, data collection processes, curated
+datasets, annotations, trained models and associated materials,
+is the intellectual property of Art J Olson, unless otherwise
+explicitly stated.
+
+All rights not expressly granted under this notice are reserved.
+
+Access to this project does not constitute a transfer of ownership,
+intellectual property rights or unrestricted permission to reuse
+any part of the project.
+
+──────────────────────────────────────────────────────────────
+2. ACADEMIC EVALUATION PERMISSION
+
+This project is made available for academic assessment,
+educational review and research evaluation.
+
+Permission is granted to academic assessors, supervisors and
+authorised reviewers to:
+
+- Access and inspect the project.
+- Review its source code and documentation.
+- Execute the software for assessment and evaluation purposes.
+- Examine provided data and model outputs within the scope
+  of the assessment.
+- Reference and cite the project in academic work.
+
+This permission is limited to the purposes described above.
+
+Academic access does not constitute an open-source release
+or a general licence for redistribution or repurposing.
+
+──────────────────────────────────────────────────────────────
+3. DATA COLLECTION AND DATASET PROTECTION
+
+The project's data collection, including its curated datasets,
+annotations, labelling structures, metadata and associated
+collection work, is a distinct and protected component.
+
+Unless explicitly authorised in writing by the rights holder,
+users may not:
+
+- Extract or independently reuse the collected dataset.
+- Republish, redistribute or make the dataset available
+  to third parties.
+- Incorporate collected data into other machine learning
+  projects, datasets or training pipelines.
+- Use the collection as a foundation for commercial or
+  independently developed products.
+- Repackage, mirror or otherwise make substantial portions
+  of the collection available elsewhere.
+
+Proper academic attribution is required whenever the project,
+its methodology or its data collection is referenced.
+
+ATTRIBUTION ALONE DOES NOT CONSTITUTE PERMISSION TO EXTRACT,
+REPRODUCE OR REUSE THE DATASET.
+
+──────────────────────────────────────────────────────────────
+4. ATTRIBUTION AND ACKNOWLEDGEMENT
+
+Any permitted academic reference to this project must
+acknowledge its original author and source.
+
+References should identify:
+
+- Project title.
+- Original author.
+- Year of creation or publication.
+- Source repository or project reference, where applicable.
+
+Users must not imply authorship, ownership or independent
+creation of materials originating from this project.
+
+──────────────────────────────────────────────────────────────
+5. NOTIFICATION AND PERMISSION REQUIREMENTS
+
+Anyone wishing to reuse, adapt, reproduce, extract or
+incorporate substantial portions of this project's materials
+into another project must contact the rights holder in advance.
+
+Requests should describe:
+
+- The intended material or dataset.
+- The proposed purpose of use.
+- Whether the use is academic, research-related or commercial.
+- The intended distribution or publication arrangements.
+
+Notification does not automatically constitute permission.
+
+Permission must be explicitly granted in writing, except
+where applicable law independently permits the use.
+
+──────────────────────────────────────────────────────────────
+6. DERIVATIVE WORKS AND MODEL REUSE
+
+The project's original implementation, source code, trained
+models, configurations, datasets and associated materials
+may not be independently repackaged, redistributed or
+presented as another project without prior written
+authorisation.
+
+Any collaboration, modification or derivative development
+involving these materials must respect the original
+ownership and attribution requirements.
+
+Separate agreements may be established for collaborative
+development and contributions.
+
+──────────────────────────────────────────────────────────────
+7. THIRD-PARTY MATERIALS AND EXTERNAL DATA
+
+Materials originating from third parties remain subject to
+their respective licences, copyright provisions, terms of
+service and applicable legal restrictions.
+
+Nothing in this licence overrides the rights of third-party
+authors, data providers, participants or other rights holders.
+
+Where applicable, personal data and confidential information
+must be handled in accordance with relevant data protection
+legislation.
+
+──────────────────────────────────────────────────────────────
+8. RESERVATION OF RIGHTS
+
+All permissions not expressly granted by this notice
+are reserved.
+
+Nothing in this document should be interpreted as granting
+unrestricted open-source, open-data or commercial reuse rights.
+
+Uses permitted by mandatory applicable law remain unaffected
+by this notice.
+
+──────────────────────────────────────────────────────────────
+9. DISCLAIMER
+
+This project and its associated materials are provided for
+academic evaluation and informational purposes.
+
+Unless otherwise agreed in writing, the project is provided
+without warranties regarding accuracy, completeness, fitness
+for a particular purpose or suitability for independent
+deployment.
+
+──────────────────────────────────────────────────────────────
+RIGHTS HOLDER
+
+Name:       Art J Olson
+Project:    Adversarial Learning
+Contact:    artjolson@gmail.com
+
+Licence Version: 1.0
+Date: 2026
+
+ALL RIGHTS RESERVED.
+──────────────────────────────────────────────────────────────
