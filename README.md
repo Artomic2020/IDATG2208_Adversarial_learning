@@ -67,8 +67,12 @@ ground complexity, and numeral styles (Netzer et al., 2011)
 
 ### ResNet-18
 
-### CNN
-The lightweight five-convolutional-layer CNN with one fully connected layer stacking 3x3 convo-
+ResNet-18 is a a CNN architecture that introduces residual connections to solve the degradation problem. Skip connections let gradients flow freely during backpropagation, 
+enabling stable training at depths that previously failed. At 18 layers it balances speed, accuracy, and simplicity, making it a reliable starting point for image classification tasks.
+
+### Our custom CNN
+
+A lightweight five-convolutional-layer CNN with one fully connected layer stacking 3x3 convo-
 lution blocks with progressive channel widths(8,16,32 and 128), batch normalization and ReLU.
 Average max-pooling after conv 2 and conv 4 produces 128-dimension feature vector that connects
 to the classification layer (configurable to multiple datasets: CIFAR, SVHN)
