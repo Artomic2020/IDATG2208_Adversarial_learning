@@ -42,6 +42,9 @@ The objective of this research is to investigate and develop methodological appr
 ## Model Information
 ### ResNet-18
 ### CNN
+
+<img width="2800" height="979" alt="v5-narrow-cnn (2)" src="https://github.com/user-attachments/assets/f02347a0-3a06-4e4d-a5ae-a5d653f98d65" />
+
 The lightweight five-convolutional-layer CNN with one fully connected layer stacking 3x3 convo-
 lution blocks with progressive channel widths(8,16,32 and 128), batch normalization and ReLU.
 Average max-pooling after conv 2 and conv 4 produces 128-dimension feature vector that connects
