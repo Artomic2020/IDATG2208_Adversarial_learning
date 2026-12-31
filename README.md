@@ -22,31 +22,45 @@ Hou, Z., Gao, W., & Liu, X. (2026). Fine-grained iterative adversarial attacks w
 computation budget. In Proceedings of the Fourteenth International Conference on Learning
 Representations (ICLR 2026). https://arxiv.org/abs/2510.26981
 
-### Research Objective
+## Research Objective
 
 The objective of this research is to investigate and develop methodological approaches for machine learning, with a particular focus on adversarial learning, robustness, and computational efficiency. The research aims to examine how different learning strategies, model architectures, training procedures, and adversarial conditions influence model performance, reliability, and resilience. Furthermore, it seeks to establish systematic evaluation frameworks for assessing the robustness and generalisation capabilities of machine learning models under different adversarial scenarios.
-
 
 3. Features
 4. System Architecture
 5. Technology Stack
 6. Installation
 7. Usage
-8. Dataset Overview
-9. Model Information
-10. Evaluation and Results
-11. Limitations
-12. Project Structure
-13. Licence and Attribution
-14. Documentation
-15. Contact
+
+## Dataset Overview
+### CIFAR-10
+### CIFAR-100
+### SVHN
+## Model Information
+### ResNet-18
+### CNN
+The lightweight five-convolutional-layer CNN with one fully connected layer stacking 3x3 convo-
+lution blocks with progressive channel widths(8,16,32 and 128), batch normalization and ReLU.
+Average max-pooling after conv 2 and conv 4 produces 128-dimension feature vector that connects
+to the classification layer (configurable to multiple datasets: CIFAR, SVHN)
 
 
+## Evaluation and Results
+
+## Limitations
+
+## Project Structure
+
+## Licence and Attribution
+
+## Documentation
+## Contact
+
+Art Jorstad Olson,  artjo@stud.ntnu.no
 
 ## Checkpoint 1 · Dataset 1 (CIFAR-100) · Standard ResNet-18
 
 **Clean baseline: 40.53% test accuracy** after 10 epochs on an NVIDIA GeForce RTX 4060 Laptop GPU (seed `42`).
-
 
 Training on: cuda
 Epoch [1/10]  Train Loss:  4.1699 | Train Acc: 5.01% | Test Acc:  6.35%
