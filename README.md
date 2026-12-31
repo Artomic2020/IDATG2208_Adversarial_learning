@@ -10,7 +10,7 @@ This study reproduces and extends the experimental work of of selected results f
 Iterative Adversarial Attacks with Limited Computation Budget (Hou et al., 2025) comparing 
 Full PGD, Early-stopped PGD, and Spiking-PGD under controlled computational budgets. 
 A systematic parameter sensitivity analysi is conductedon CIFAR-100 and SVHN using ResNet-18 
-and Spiking-PGD. The report furthers the research to an independently specified five-layer narrow 
+and Spiking-PGD. This project furthers the research to an independently specified five-layer narrow 
 convolusional neural network (CNN) to compare network architectures based on computational efficiency, 
 classification accuracy, and adversarial method robustness. The results highlight some of
 the relevant dataset characteristics, model architecture differences, and adversarial
@@ -21,6 +21,26 @@ training parameters.
 Hou, Z., Gao, W., & Liu, X. (2026). Fine-grained iterative adversarial attacks with limited
 computation budget. In Proceedings of the Fourteenth International Conference on Learning
 Representations (ICLR 2026). https://arxiv.org/abs/2510.26981
+
+### Research Objective
+
+The objective of this research is to investigate and develop methodological approaches for machine learning, with a particular focus on adversarial learning, robustness, and generalisation. The research aims to examine how different learning strategies, model architectures, training procedures, and adversarial conditions influence model performance, reliability, and resilience. Furthermore, it seeks to establish systematic evaluation frameworks for assessing the robustness and generalisation capabilities of machine learning models under different adversarial scenarios.
+
+
+3. Features
+4. System Architecture
+5. Technology Stack
+6. Installation
+7. Usage
+8. Dataset Overview
+9. Model Information
+10. Evaluation and Results
+11. Limitations
+12. Project Structure
+13. Licence and Attribution
+14. Documentation
+15. Contact
+
 
 
 ## Checkpoint 1 · Dataset 1 (CIFAR-100) · Standard ResNet-18
