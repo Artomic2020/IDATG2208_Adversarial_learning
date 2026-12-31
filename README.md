@@ -24,7 +24,7 @@ Representations (ICLR 2026). https://arxiv.org/abs/2510.26981
 
 ### Research Objective
 
-The objective of this research is to investigate and develop methodological approaches for machine learning, with a particular focus on adversarial learning, robustness, and generalisation. The research aims to examine how different learning strategies, model architectures, training procedures, and adversarial conditions influence model performance, reliability, and resilience. Furthermore, it seeks to establish systematic evaluation frameworks for assessing the robustness and generalisation capabilities of machine learning models under different adversarial scenarios.
+The objective of this research is to investigate and develop methodological approaches for machine learning, with a particular focus on adversarial learning, robustness, and computational efficiency. The research aims to examine how different learning strategies, model architectures, training procedures, and adversarial conditions influence model performance, reliability, and resilience. Furthermore, it seeks to establish systematic evaluation frameworks for assessing the robustness and generalisation capabilities of machine learning models under different adversarial scenarios.
 
 
 3. Features
