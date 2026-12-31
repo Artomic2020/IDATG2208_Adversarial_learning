@@ -31,7 +31,7 @@ The objective of this research is to investigate and develop methodological appr
 - Python – experimental implementation and data processing
 - PyTorch – deep learning framework, with potential future TensorFlow implementation
 - CUDA – GPU-accelerated computation
-- PowerShell – experiment orchestration and batch execution
+- PowerShell – batch execution
 - Visual Studio Code – development environment
 - Git / GitHub – source code, version control and experimental results repository
 
