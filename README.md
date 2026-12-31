@@ -35,8 +35,18 @@ The objective of this research is to investigate and develop methodological appr
 
 ## Dataset Overview
 
+The CIFAR-100 and SVHN datasets are widely used in the field of computer vision, serving as foun-
+dational tools for developing and testing machine learning models. The datasets are each collections
+of images.
 
 ### CIFAR-10
+
+SVHN (Street View House Numbers) is a real-world digit recognition dataset containing over
+600,000 labeled images of House Number digits from Google Street View, available in both
+full-resolution and 32×32 cropped formats, labeled as 10 digit classes (0–9). The dataset contains
+real-world images of house numbers exhibiting variations in perspective, skew, illumination, back-
+ground complexity, and numeral styles (Netzer et al., 2011)
+
 ### CIFAR-100
 The CIFAR-100 dataset consists of 100 classes, each containing 600 images. There are 500 training
 images and 100 testing images per class. These classes are grouped into 20 superclasses. Each
@@ -47,12 +57,17 @@ The CIFAR-100 dataset is one of the labeled subsets of the 80 million tiny image
 10 and CIFAR-100 were created by Alex Krizhevsky, Vinod Nair, and Geoffrey Hinton (Krizhevsky,
 2009)
 ### SVHN
+SVHN (Street View House Numbers) is a real-world digit recognition dataset containing over
+600,000 labeled images of House Number digits from Google Street View, available in both
+full-resolution and 32×32 cropped formats, labeled as 10 digit classes (0–9). The dataset contains
+real-world images of house numbers exhibiting variations in perspective, skew, illumination, back-
+ground complexity, and numeral styles (Netzer et al., 2011)
+
 ## Model Information
+
 ### ResNet-18
+
 ### CNN
-
-<img width="2800" height="979" alt="v5-narrow-cnn (2)" src="https://github.com/user-attachments/assets/f02347a0-3a06-4e4d-a5ae-a5d653f98d65" />
-
 The lightweight five-convolutional-layer CNN with one fully connected layer stacking 3x3 convo-
 lution blocks with progressive channel widths(8,16,32 and 128), batch normalization and ReLU.
 Average max-pooling after conv 2 and conv 4 produces 128-dimension feature vector that connects
