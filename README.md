@@ -63,6 +63,10 @@ full-resolution and 32×32 cropped formats, labeled as 10 digit classes (0–9).
 real-world images of house numbers exhibiting variations in perspective, skew, illumination, back-
 ground complexity, and numeral styles (Netzer et al., 2011)
 
+SVHN is a dataset of photographed digits compiled from a significantly harder, unsolved, real world settings (recognizing digits and numbers in natural scene images). 
+SVHN is obtained from house numbers in Google Street View images. Images are cropped to a relevant sample area, but skew, focus, color, type arrangement, 
+image quality all vary and there can be distracting digits to the sides of the digit of interest.
+
 ## Model Information
 
 ### ResNet-18
